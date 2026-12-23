@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gravity Flip</title>
+<meta name="claude:search" content="A minimalist side-scrolling browser game where a square runs forward on its own and the player flips gravity to dodge spikes and reach a portal. Five levels, one-button control with Space, click or tap. Dark navy, cyan and orange neon style; a gravity-switching platformer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <span id="hudLevel">Level 1</span>
+    <div id="bar"><i id="barFill"></i></div>
+    <span>Flips <b id="hudFlips">0</b></span>
+    <button id="soundBtn" type="button">Sound on</button>
+    <button id="pauseBtn" type="button">Pause</button>
+  </header>
+  <div id="stage"><canvas id="game" width="960" height="540" aria-label="Gravity Flip game area"></canvas></div>
+  <p id="hint">Space, click or tap to flip gravity. Esc or P to pause.<span class="rotate"> Turn your phone sideways for a bigger view.</span></p>
+  <section id="overlay" role="dialog" aria-labelledby="ovTitle">
+    <div class="panel">
+      <h1 id="ovTitle">GRAVITY FLIP</h1>
+      <p id="ovText">Flip. Adapt. Escape.</p>
+      <div id="levels"></div>
+      <div id="actions"></div>
+    </div>
+  </section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
